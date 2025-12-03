@@ -1,9 +1,8 @@
-import { Provider as PaperProvider } from "react-native-paper";
-import DanhBaApp from "../app-example/components/common/DanhBaApp";
+import React from "react";
+import ProductGrid from "../app-example/components/common/ProductGrid";
+import SignUpScreen from "../app-example/screens/auth/SignupScreen";
+import AppNavigator from "@/app-example/components/buoi15/AppNavigator";
+
 export default function Index() {
-  return (
-    <PaperProvider>
-      <DanhBaApp />
-    </PaperProvider>
-  );
+  return <AppNavigator />;
 }
